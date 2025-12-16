@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Ciao, sono Francesco
 
-<!--
-**francescodigiamb/francescodigiamb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Back-End Developer con focus su **Java** e **Spring Boot**.  
+Ho completato un corso di **Back-End Web Development con Boolean** e sviluppo applicazioni web utilizzando **architettura MVC**, **MySQL** e **JPA**, migliorando continuamente le mie competenze tramite progetti personali reali.
 
-Here are some ideas to get you started:
+## 🚀 Progetti personali
+- **FitnessClub – Sistema di prenotazione corsi**  
+  Applicazione Spring Boot per la gestione di corsi, prenotazioni, capienza e liste di attesa.  
+  👉 https://github.com/francescodigiamb/prenotazioni-palestra
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Gestione Impianti Ascensori**  
+  Applicazione web per la gestione di luoghi, impianti e interventi di manutenzione.  
+  👉 https://github.com/francescodigiamb/gestione-ascensori
+
+## 🛠 Stack Tecnologico
+Java · Spring Boot · MySQL · JPA/Hibernate · Thymeleaf · HTML · CSS · Git
